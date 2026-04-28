@@ -13,4 +13,4 @@ dependencies = ["click"]
 prime-pack = "prime_pack.cli:main"
 
 [tool.setuptools.packages.find]
-where = ["."]
+include = ["prime_pack*"]
